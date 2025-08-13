@@ -7,6 +7,7 @@
 //
 
 #import "YYViewController.h"
+#import <YYMarqueeView.h>
 
 @interface YYViewController ()
 

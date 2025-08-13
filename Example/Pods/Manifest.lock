@@ -1,0 +1,27 @@
+PODS:
+  - FBSnapshotTestCase (2.1.4):
+    - FBSnapshotTestCase/SwiftSupport (= 2.1.4)
+  - FBSnapshotTestCase/Core (2.1.4)
+  - FBSnapshotTestCase/SwiftSupport (2.1.4):
+    - FBSnapshotTestCase/Core
+  - YYMarqueeView (0.1.0)
+
+DEPENDENCIES:
+  - FBSnapshotTestCase
+  - YYMarqueeView (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - FBSnapshotTestCase
+
+EXTERNAL SOURCES:
+  YYMarqueeView:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  FBSnapshotTestCase: 094f9f314decbabe373b87cc339bea235a63e07a
+  YYMarqueeView: d0b059e3b3c4f3833cc3132ca46c57caaa19c402
+
+PODFILE CHECKSUM: 0d57918d55d75b0ac08887bdffefc67c027cf9ea
+
+COCOAPODS: 1.16.2

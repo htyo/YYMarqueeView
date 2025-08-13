@@ -1,0 +1,6 @@
+framework module YYMarqueeView {
+  umbrella header "YYMarqueeView-umbrella.h"
+
+  export *
+  module * { export * }
+}
