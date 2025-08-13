@@ -75,12 +75,12 @@
 		056A7E6052143613664D883ABF1B4844 /* YYMarqueeView-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "YYMarqueeView-umbrella.h"; sourceTree = "<group>"; };
 		0F538C426803AE34255FC6E35B408CCA /* UIApplication+StrictKeyWindow.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIApplication+StrictKeyWindow.m"; path = "FBSnapshotTestCase/Categories/UIApplication+StrictKeyWindow.m"; sourceTree = "<group>"; };
 		18E38E0708F41ABF33700CC3947EF6A5 /* Pods-YYMarqueeView_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-YYMarqueeView_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
-		18ED8ECA2CD77003221510905F15BCB0 /* Pods-YYMarqueeView_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-YYMarqueeView_Example"; path = Pods_YYMarqueeView_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		18ED8ECA2CD77003221510905F15BCB0 /* Pods_YYMarqueeView_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_YYMarqueeView_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1ADA6E655DC84D06359BD0ED5E36C783 /* FBSnapshotTestCase-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "FBSnapshotTestCase-dummy.m"; sourceTree = "<group>"; };
 		1C5778EAB5F68E078D3A0B43536CC6BE /* YYMarqueeView-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "YYMarqueeView-dummy.m"; sourceTree = "<group>"; };
 		1E7E4931DD9FEB6C54D3C832C70C425F /* Pods-YYMarqueeView_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-YYMarqueeView_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		1F5059524F99D0041CC13BA0ED389052 /* Pods-YYMarqueeView_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-YYMarqueeView_Example.modulemap"; sourceTree = "<group>"; };
-		217278EF8DAB537D6C6E8BF39F37F1D3 /* YYMarqueeView */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = YYMarqueeView; path = YYMarqueeView.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		217278EF8DAB537D6C6E8BF39F37F1D3 /* YYMarqueeView.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = YYMarqueeView.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		235A78CFFA6D8B8D86CACD733531CB13 /* UIImage+Compare.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+Compare.m"; path = "FBSnapshotTestCase/Categories/UIImage+Compare.m"; sourceTree = "<group>"; };
 		2596F340CEC193DD84E9F4BFB5A7203D /* YYMarqueeViewTouchReceiver.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYMarqueeViewTouchReceiver.h; path = YYMarqueeView/Classes/YYMarqueeViewTouchReceiver.h; sourceTree = "<group>"; };
 		26216896DAADCAB450333B60DDC4A2EA /* YYMarqueeItemView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYMarqueeItemView.h; path = YYMarqueeView/Classes/YYMarqueeItemView.h; sourceTree = "<group>"; };
@@ -89,13 +89,13 @@
 		284833D18C244D2B42966B6EE425AA59 /* UIImage+Snapshot.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+Snapshot.h"; path = "FBSnapshotTestCase/Categories/UIImage+Snapshot.h"; sourceTree = "<group>"; };
 		29FB7D02DEE05AB5D169D77D54293455 /* Pods-YYMarqueeView_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-YYMarqueeView_Example-Info.plist"; sourceTree = "<group>"; };
 		3673F472625B81AED867F9D0F620EEF1 /* Pods-YYMarqueeView_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-YYMarqueeView_Tests-umbrella.h"; sourceTree = "<group>"; };
-		3957F2FF9FD5E4D28C71E4F4E6B20E84 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		3957F2FF9FD5E4D28C71E4F4E6B20E84 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		3F0D66CF296ABBC57EC4D0452397E235 /* SwiftSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwiftSupport.swift; path = FBSnapshotTestCase/SwiftSupport.swift; sourceTree = "<group>"; };
 		4138A0A13FF7F7B73435E87E54C56C18 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
 		4568279DE47DC3AB91598E1317503995 /* UIImage+Diff.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+Diff.m"; path = "FBSnapshotTestCase/Categories/UIImage+Diff.m"; sourceTree = "<group>"; };
 		4C6513B09838318BD763CFD5390D1DE0 /* FBSnapshotTestCase.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBSnapshotTestCase.release.xcconfig; sourceTree = "<group>"; };
 		4CF3776AADD0545DAA74D691D9675F11 /* Pods-YYMarqueeView_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-YYMarqueeView_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
-		5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = FBSnapshotTestCase; path = FBSnapshotTestCase.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FBSnapshotTestCase.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E6B5E773973965C73BC40D4388B4C07 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
 		5EBA806499C410073C5C8268827A14D6 /* YYMarqueeView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYMarqueeView.m; path = YYMarqueeView/Classes/YYMarqueeView.m; sourceTree = "<group>"; };
 		6003216AAAAC59BC351009521C3E503E /* YYMarqueeView.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YYMarqueeView.release.xcconfig; sourceTree = "<group>"; };
@@ -113,22 +113,22 @@
 		88B1DEEBF6316A84D7413645212492FF /* FBSnapshotTestCasePlatform.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBSnapshotTestCasePlatform.h; path = FBSnapshotTestCase/FBSnapshotTestCasePlatform.h; sourceTree = "<group>"; };
 		8DC3D150D00F797AA9935CE3577668FA /* YYMarqueeView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYMarqueeView.h; path = YYMarqueeView/Classes/YYMarqueeView.h; sourceTree = "<group>"; };
 		8E5923010B02074CAA9AAF6EA02D66AA /* FBSnapshotTestCase-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FBSnapshotTestCase-umbrella.h"; sourceTree = "<group>"; };
-		9293CF58FE73A3A153233666A13393F3 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		9293CF58FE73A3A153233666A13393F3 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		9468E867498BBAF36F9AFFE4845F8B09 /* FBSnapshotTestCase.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBSnapshotTestCase.debug.xcconfig; sourceTree = "<group>"; };
 		96187BF3038121CC146335E9FF0B0AFF /* UIImage+Diff.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+Diff.h"; path = "FBSnapshotTestCase/Categories/UIImage+Diff.h"; sourceTree = "<group>"; };
 		97C3B057B760E34F79F463AD2CDA8582 /* YYMarqueeItemView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYMarqueeItemView.m; path = YYMarqueeView/Classes/YYMarqueeItemView.m; sourceTree = "<group>"; };
 		99A67367E018411D614EC8536A8A1C5B /* UIApplication+StrictKeyWindow.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIApplication+StrictKeyWindow.h"; path = "FBSnapshotTestCase/Categories/UIApplication+StrictKeyWindow.h"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		A15DC76542C03A1A741A53037FDEB398 /* YYMarqueeView.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YYMarqueeView.debug.xcconfig; sourceTree = "<group>"; };
 		A2244A89EFC624036D7B3CC04D04AEEB /* YYMarqueeView-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "YYMarqueeView-prefix.pch"; sourceTree = "<group>"; };
 		A26D56000650E683D7EA0D83C06DBCDC /* Pods-YYMarqueeView_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-YYMarqueeView_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		A4BD4168117E8C375F14F2F4A1AC8166 /* Pods-YYMarqueeView_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-YYMarqueeView_Tests"; path = Pods_YYMarqueeView_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A4BD4168117E8C375F14F2F4A1AC8166 /* Pods_YYMarqueeView_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_YYMarqueeView_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		AE9FF9459FBCDC4AF88FB6B5A4CC1439 /* FBSnapshotTestController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBSnapshotTestController.h; path = FBSnapshotTestCase/FBSnapshotTestController.h; sourceTree = "<group>"; };
 		B7103CA00AED20722C5B69CA5B4F6938 /* FBSnapshotTestCase-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "FBSnapshotTestCase-Info.plist"; sourceTree = "<group>"; };
 		B7D24294396C7C53FFA81D7D9FAAD7DA /* Pods-YYMarqueeView_Tests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-YYMarqueeView_Tests-frameworks.sh"; sourceTree = "<group>"; };
 		CBFEDFAA1A877A97AAFD66423A0EC613 /* Pods-YYMarqueeView_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-YYMarqueeView_Tests.modulemap"; sourceTree = "<group>"; };
 		CBFF6C5FD9C3A84274A9314D3E940B6E /* FBSnapshotTestCase.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = FBSnapshotTestCase.modulemap; sourceTree = "<group>"; };
-		CC16A13ED70CCE2879B5327DE5603A0C /* YYMarqueeView.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = YYMarqueeView.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		CC16A13ED70CCE2879B5327DE5603A0C /* YYMarqueeView.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = YYMarqueeView.podspec; sourceTree = "<group>"; tabWidth = 2; };
 		D08CEBB9BDD9EF7A662ECFC0305C169E /* FBSnapshotTestCase-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FBSnapshotTestCase-prefix.pch"; sourceTree = "<group>"; };
 		D872A3EE224412D4057C234FBC629F9C /* UIImage+Snapshot.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+Snapshot.m"; path = "FBSnapshotTestCase/Categories/UIImage+Snapshot.m"; sourceTree = "<group>"; };
 		DD2732355F870A3CBBEBAE25CB085F2E /* Pods-YYMarqueeView_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-YYMarqueeView_Tests.release.xcconfig"; sourceTree = "<group>"; };
@@ -200,10 +200,10 @@
 		4EB0C1DCBEBE559C990ED1D786984F47 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase */,
-				18ED8ECA2CD77003221510905F15BCB0 /* Pods-YYMarqueeView_Example */,
-				A4BD4168117E8C375F14F2F4A1AC8166 /* Pods-YYMarqueeView_Tests */,
-				217278EF8DAB537D6C6E8BF39F37F1D3 /* YYMarqueeView */,
+				5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase.framework */,
+				18ED8ECA2CD77003221510905F15BCB0 /* Pods_YYMarqueeView_Example.framework */,
+				A4BD4168117E8C375F14F2F4A1AC8166 /* Pods_YYMarqueeView_Tests.framework */,
+				217278EF8DAB537D6C6E8BF39F37F1D3 /* YYMarqueeView.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -290,7 +290,6 @@
 				B69B2ECE2D2C9A3924A9231138CE0BBC /* Support Files */,
 				906402ECC4C6C5EB58DD365FD2C64E92 /* SwiftSupport */,
 			);
-			name = FBSnapshotTestCase;
 			path = FBSnapshotTestCase;
 			sourceTree = "<group>";
 		};
@@ -436,7 +435,7 @@
 			);
 			name = YYMarqueeView;
 			productName = YYMarqueeView;
-			productReference = 217278EF8DAB537D6C6E8BF39F37F1D3 /* YYMarqueeView */;
+			productReference = 217278EF8DAB537D6C6E8BF39F37F1D3 /* YYMarqueeView.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		54BD6D55218998B858BD1C32FD81C112 /* Pods-YYMarqueeView_Tests */ = {
@@ -456,7 +455,7 @@
 			);
 			name = "Pods-YYMarqueeView_Tests";
 			productName = Pods_YYMarqueeView_Tests;
-			productReference = A4BD4168117E8C375F14F2F4A1AC8166 /* Pods-YYMarqueeView_Tests */;
+			productReference = A4BD4168117E8C375F14F2F4A1AC8166 /* Pods_YYMarqueeView_Tests.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		98A98149697C80CEF8D5772791E92E66 /* FBSnapshotTestCase */ = {
@@ -474,7 +473,7 @@
 			);
 			name = FBSnapshotTestCase;
 			productName = FBSnapshotTestCase;
-			productReference = 5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase */;
+			productReference = 5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		FFB270EE370690B6C1ADCA3CE614D1FA /* Pods-YYMarqueeView_Example */ = {
@@ -493,7 +492,7 @@
 			);
 			name = "Pods-YYMarqueeView_Example";
 			productName = Pods_YYMarqueeView_Example;
-			productReference = 18ED8ECA2CD77003221510905F15BCB0 /* Pods-YYMarqueeView_Example */;
+			productReference = 18ED8ECA2CD77003221510905F15BCB0 /* Pods_YYMarqueeView_Example.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -514,8 +513,6 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 4EB0C1DCBEBE559C990ED1D786984F47 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -822,8 +819,7 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};
